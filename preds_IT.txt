@@ -1,0 +1,4 @@
+has-vulnerability-CVE-2019-0575
+has-vulnerability-CVE-2019-0584
+has-vulnerability-CVE-2018-0538
+has-vulnerability-CVE-2017-9312

@@ -1,0 +1,4 @@
+has-fault-pilot-extinction-due-to-compromised
+
+# optional comments
+; another comment

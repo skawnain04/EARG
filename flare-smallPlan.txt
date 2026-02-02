@@ -1,0 +1,18 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /bin/python3 /s/chopin/l/grad/shadaab/Downloads/downward/builds/release/bin/translate/translate.py flare-smallDomain-abstractedTest.pddl flare-smallProblem.pddl --sas-file output.sas
+Parsing...
+Parsing task
+	->Parsing goal
+	->Parsing condition
+Expected logical operator or predicate name
+Got: has-fault-flare-flameout
+translate exit code: 31
+
+Driver aborting after translate
+INFO     Planner time: 0.05s

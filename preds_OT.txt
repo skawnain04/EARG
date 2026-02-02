@@ -1,0 +1,4 @@
+has-fault-valve-blocked-close-due-to-compromised
+has-fault-manual-isolation-valve-close-due-to-compromised
+has-fault-pilot-low-supply-pressure-due-to-compromised
+has-fault-pilot-extinction-due-to-compromised

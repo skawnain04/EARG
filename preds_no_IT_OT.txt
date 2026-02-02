@@ -1,0 +1,8 @@
+has-vulnerability-CVE-2019-0575
+has-vulnerability-CVE-2019-0584
+has-vulnerability-CVE-2018-0538
+has-vulnerability-CVE-2017-9312
+has-fault-valve-blocked-close-due-to-compromised
+has-fault-manual-isolation-valve-close-due-to-compromised
+has-fault-pilot-low-supply-pressure-due-to-compromised
+has-fault-pilot-extinction-due-to-compromised
